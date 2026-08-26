@@ -57,7 +57,7 @@ spec:
       runAsUser: 1001
   steps:
     - name: get-advisory-severity
-      image: quay.io/konflux-ci/release-service-utils@sha256:a7c2f6ae40cc5cd0d333e56c45200530a592ac9d7932bc6818cfa2e710c7457f
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:23450ef3ec18ed9ac15a52074d69e83a1be97a0f28f57da71044885683eaa5ba
       computeResources:
         limits:
           memory: 256Mi

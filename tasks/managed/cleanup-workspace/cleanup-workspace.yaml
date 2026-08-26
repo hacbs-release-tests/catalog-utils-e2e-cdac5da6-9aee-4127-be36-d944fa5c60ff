@@ -48,7 +48,7 @@ spec:
         readOnly: true
   steps:
     - name: cleanup
-      image: quay.io/konflux-ci/release-service-utils@sha256:3d6691b8f9e0d44757abe3da4d0d0500ec9e15117df09ebd74b23a6d4a15e3cc
+      image: quay.io/redhat-user-workloads/rhtap-release-2-tenant/release-service-utils-standalone@sha256:23450ef3ec18ed9ac15a52074d69e83a1be97a0f28f57da71044885683eaa5ba
       computeResources:
         limits:
           memory: 128Mi
